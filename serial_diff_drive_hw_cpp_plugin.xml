@@ -1,0 +1,9 @@
+<library path="serial_diff_drive_hw_cpp">
+  <class name="serial_diff_drive_hw_cpp::SerialDiffDriveHW"
+         type="serial_diff_drive_hw_cpp::SerialDiffDriveHW"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Serial differential drive hardware interface using ROS2 control C++ SystemInterface.
+    </description>
+  </class>
+</library>
